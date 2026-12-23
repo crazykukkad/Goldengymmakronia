@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Golden Gym | Makronia, Sagar</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="scripts.js"></script>
+  </head>
+  <body id="home">
+    <header>
+      <a class="brand" href="#home"
+        ><svg
+          viewBox="0 0 48 36"
+          width="42"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"
+        >
+          <path d="M3 18h42M8 11v14M15 6v24M33 6v24M40 11v14" /></svg
+        >GOLDEN <i>GYM</i></a
+      >
+      <nav>
+        <a href="#home">Home</a><a href="#plans">Memberships</a
+        ><a href="#about">About us</a><a href="#gallery">Gallery</a>
+      </nav>
+      <a class="btn" href="#visit">Visit us →</a>
+    </header>
+    <main>
+      <section class="hero">
+        <small>MAKRONIA, SAGAR &nbsp; / &nbsp; EST. 2014</small>
+        <h1>GOLDEN<br /><i>GYM</i></h1>
+        <p>
+          Lift, stretch and train in dedicated spaces on one spacious, centrally
+          cooled floor.
+        </p>
+        <a class="btn" href="#plans">View memberships ↓</a>
+        <a class="btn outline" href="#gallery">Explore the gym</a>
+        <div class="controls">
+          <button aria-label="Previous photo">←</button
+          ><span id="counter">01 / 07</span
+          ><button aria-label="Next photo">→</button>
+        </div>
+      </section>
+      <aside>
+        <div>01 <strong>Spacious training floor</strong></div>
+        <div>02 <strong>Centralised cooling</strong></div>
+        <div>03 <strong>In-house sauna</strong></div>
+      </aside>
+      <section id="plans">
+        <small>MEMBERSHIPS</small>
+        <h2>CHOOSE YOUR PLAN</h2>
+        <div class="cards"></div>
+        
+      </section>
+      <section id="about">
+        <img
+          src="images/1000291308.jpg"
+          alt="Mirrors and equipment across the lifting area"
+        />
+        <div>
+          <small>ABOUT GOLDEN GYM</small>
+          <h2>ROOM TO TRAIN</h2>
+          <p>
+            Jitendra Singh owns Golden Gym, established in Makronia in 2014. The
+            open floor has separate areas for cardio, stretching and lifting.
+          </p>
+          <p>
+            Warm up on a treadmill, move to the free weights, then take time to
+            stretch. Central cooling runs throughout the training space, and
+            there’s a sauna on site.
+          </p>
+          <a href="#visit">See opening hours ↓</a>
+        </div>
+      </section>
+      <section id="gallery">
+        <small>PHOTO GALLERY</small>
+        <h2>INSIDE GOLDEN GYM</h2>
+        <div class="photos"></div>
+      </section>
+      <section id="visit">
+        <div>
+          <small>MAKRONIA, SAGAR</small>
+          <h2>VISIT THE GYM</h2>
+          <p>Ask about memberships at reception during either session.</p>
+          <a
+            class="btn"
+            href="https://maps.app.goo.gl/Q2D3wzQJXPb4Ao5C8"
+            target="_blank"
+            rel="noopener"
+            >Find on Google Maps →</a
+          >
+        </div>
+        <div class="hours">
+          <b>Opening hours</b>
+          <p>Morning <strong>6:00 AM – 11:00 AM</strong></p>
+          <p>Evening <strong>4:00 PM – 9:30 PM</strong></p>
+        </div>
+      </section>
+    </main>
+    <footer>© Golden Gym, Makronia <a href="#home">Back to top ↑</a></footer>
+    <dialog id="plan" aria-labelledby="term">
+      <button class="close" aria-label="Close">×</button
+      ><small>MEMBERSHIP ENQUIRY</small>
+      <h2 id="term"></h2>
+      <p id="detail"></p>
+      <form
+        id="enquiry"
+        autocomplete="on"
+        method="post"
+        action="https://formsubmit.co/goldengymmakronia@gmail.com"
+      >
+        <label for="member">Full name</label
+        ><input
+          id="member"
+          name="name"
+          autocomplete="name"
+          maxlength="80"
+          placeholder="Enter your name"
+          required
+          autofocus
+        />
+        <label for="phone">Phone number</label
+        ><input
+          id="phone"
+          name="phone"
+          type="tel"
+          inputmode="tel"
+          autocomplete="tel"
+          maxlength="20"
+          placeholder="10-digit mobile number"
+          required
+        />
+        <input type="hidden" name="Membership" /><input
+          type="hidden"
+          name="Price"
+        /><input type="hidden" name="Submitted" /><input
+          type="hidden"
+          name="_subject"
+          value="Golden Gym membership enquiry"
+        />
+        
+        <button type="submit">Send enquiry →</button>
+      </form>
+    </dialog>
+    <dialog id="viewer">
+      <button class="close" aria-label="Close photo">×</button><img alt="" />
+      <div class="controls">
+        <button aria-label="Previous image">←</button><span></span
+        ><button aria-label="Next image">→</button>
+      </div>
+    </dialog>
+  </body>
+</html>
